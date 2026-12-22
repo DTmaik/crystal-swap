@@ -1,0 +1,19 @@
+{
+    "name": "crystal-swap",
+    "author": "DTmaik",
+    "description": "Changes your crystals automatically in Sky Cruiser Endeavor.",
+    "version": "1.5",
+    "options": {
+        "cliName": "Crystal Swap",
+        "guiName": "Crystal Swap",
+        "settingsVersion": 4,
+        "settingsFile": "config.json",
+        "settingsMigrator": "settings_migrator.js",
+        "reloadable": true
+    },
+    "servers": [
+        "https://raw.githubusercontent.com/DTmaik/crystal-swap/main/"
+    ],
+    "supportUrl": "https://github.com/DTmaik/crystal-swap/issues",
+    "disableAutoUpdate": false
+}
