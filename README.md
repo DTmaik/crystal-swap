@@ -1,5 +1,7 @@
 # Crystal Swap
 
+A TERA Toolbox mod for Classic TERA.
+
 Changes your crystals automatically in Sky Cruiser Endeavor:
 
 - **Weapon:** Backbiting for the trash and Putrion, your normal crystals for Perimos and Darkan.
